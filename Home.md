@@ -76,12 +76,12 @@ _planing your game_
 
 by end of week - have built version 1
 
-* day 1 - build a simple version with just two elements, and the user is able to drag one onto the other
-** user touch, circle's position is location of touch - (only requires touches_began and touches_moved)
-* day 2 - add value changes and also that the elements reset to their initial position after dragging
+* day 1 - build a perfect pentagon
+* day 2 - build a simple version with just two elements, and the user is able to drag one onto the other
+** user touch, circle's position is location of touch - (only requires touches_began and touches_moved)add value changes and also that the elements reset to their initial position after dragging
 * day 3 - add a third element, and implement the logic of different elemental interactions
 * day 4 - add the remaining 3 elements and make sure that the user is able to drag all of them onto all of the other, and have the values change according
-* day 5 - polish and brainstorm for next version
+* day 5 - debug and brainstorm for next version
 
 
 #### Week 2
