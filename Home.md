@@ -41,7 +41,7 @@ Damaging interactions:
 * water & fire = fire - 1
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+a typical puzzle will have the values of the elements skewed at the start, and the player's goal will be to bring the elements back into balance.
 
 [Back to top ^](#)
 
@@ -50,44 +50,66 @@ Damaging interactions:
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* an opening scene that lists the interactions and tells the players that their goal is to use these rules of interaction to bring the elements back into balance
+* the game scene where the player is able to drag the elements in order to combine them
 
 #### Controls/Input
-[describe the control scheme used in the game]
+dragging one element onto another to combine them and generate the new values as a result of that interaction
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * the elements
 * SKS
-  * [list SKS files you will need to create]
+  * gameScene.sks
+* rulesExplanation.sks
+
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+
+by end of week - have built version 1
+
+* day 1 - build a simple version with just two elements, and the user is able to drag one onto the other
+** user touch, circle's position is location of touch - (only requires touches_began and touches_moved)
+* day 2 - add value changes and also that the elements reset to their initial position after dragging
+* day 3 - add a third element, and implement the logic of different elemental interactions
+* day 4 - add the remaining 3 elements and make sure that the user is able to drag all of them onto all of the other, and have the values change according
+* day 5 - polish and brainstorm for next version
+
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* playtest version 1 
+* add a second set of consequences for elemental combinations
+* challenge mode by end of week
 
 #### Week 3
 * [goals for the week]
+* focus on art this week 
+* add textures for each of the elementals 
+* find graphical representations for each elements
+* implement textures - put pictures of elements on top of circles of corresponding colors
+* user testing
 
 #### Week 4
+_starting the polish_
 * [goals for the week, should be finishing all core gameplay]
+* changes based on user testing
+* more user testing
+* apple developer account
+* submit to app store
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
 
-#### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* read initial feedback on app store
+* plan marketing strategy/pitch/elevator speech
 
 [Back to top ^](#)
