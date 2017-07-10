@@ -27,18 +27,18 @@ The goal of the game is to balance the elements, according to the rules of eleme
 The player is trying to balance the elements.  The elements each begin with a randomly generated numeric value.  Each element is able to grow or subtract 1 from its value by combining with another certain element. The rules for these interactions are:
 
 Supporting interactions:
-wood & fire = Fire + 1
-fire & earth = earth + 1
-earth & metal = metal + 1
-metal & water = water + 1
-water & wood = wood + 1
+* wood & fire = Fire + 1
+* fire & earth = earth + 1
+* earth & metal = metal + 1
+* metal & water = water + 1
+* water & wood = wood + 1
 
 Damaging interactions:
-wood & earth = earth - 1
-fire & metal = metal - 1
-earth & water = water - 1
-metal & wood = wood - 1
-water & fire = fire - 1
+* wood & earth = earth - 1
+* fire & metal = metal - 1
+* earth & water = water - 1
+* metal & wood = wood - 1
+* water & fire = fire - 1
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
