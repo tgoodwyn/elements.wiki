@@ -78,21 +78,21 @@ by end of week - have built version 1
 
 * day 1 - build a perfect pentagon
 * day 2 - 
-** 4 hours: make it so that elements can be dragged around screen
-** 2 hours: make it so that when the circles are touched and then released, they return to their starting position
-** 2 hours: add a sklabelnode
+ * 4 hours: make it so that elements can be dragged around screen
+ * 2 hours: make it so that when the circles are touched and then released, they return to their starting position
+ * 2 hours: add a sklabelnode
 
 * day 3 - add a third element, and implement the logic of different elemental interactions
-** 4 hours: make the sklabel node follow its parent circle around the screen
-** 4 hours: code the addition changes when supporting elements interact
+ * 4 hours: make the sklabel node follow its parent circle around the screen
+ * 4 hours: code the addition changes when supporting elements interact
 
 * day 4 - 
-** 4 hours: code the subtraction changes for when damaging elements interact
-** 4 hours: add a reset button
+ * 4 hours: code the subtraction changes for when damaging elements interact
+ * 4 hours: add a reset button
 
 * day 5 - 
-** 6 hours: add a rng for initial values of the elements
-** 2 hours: debug and brainstorm for next version
+ * 6 hours: add a rng for initial values of the elements
+ * 2 hours: debug and brainstorm for next version
 
 
 
