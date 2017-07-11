@@ -74,13 +74,19 @@ dragging one element onto another to combine them and generate the new values as
 #### Week 1
 _planing your game_
 
+list of unassigned tasks:
+* after contact between two circles - reset location and disable touch for 5 seconds
+
 by end of week - have built version 1
 
 * day 1 - build a perfect pentagon
 * day 2 - 
- * 4 hours: make it so that elements can be dragged around screen
- * 2 hours: make it so that when the circles are touched and then released, they return to their starting position
- * 2 hours: add a sklabelnode
+* 1 hour: add reset location in touches ended
+* 1 hour: research touches began, touches moved, and touches ended
+* 1 hour: implement touches began, objectGrabbed variable
+* 1 hour: implement touches moved: objectGrabbed.position moves with touch
+* 1 hour: add a sklabelnode
+
 
 * day 3 - add a third element, and implement the logic of different elemental interactions
  * 4 hours: make the sklabel node follow its parent circle around the screen
