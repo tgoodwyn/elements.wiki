@@ -77,15 +77,18 @@ _planing your game_
 list of unassigned tasks:
 * after contact between two circles - reset location and disable touch for 5 seconds
 
+
 by end of week - have built version 1
 
 * day 1 - build a perfect pentagon
 * day 2 - 
-* 1 hour: add reset location in touches ended
-* 1 hour: research touches began, touches moved, and touches ended
-* 1 hour: implement touches began, objectGrabbed variable
-* 1 hour: implement touches moved: objectGrabbed.position moves with touch
-* 1 hour: add a sklabelnode
+* 1 hour: add reset location in touches ended (complete)
+* 1 hour: research touches began, touches moved, and touches ended (complete)
+* 1 hour: implement touches began, objectGrabbed variable (complete)
+* 1 hour: implement touches moved: objectGrabbed.position moves with touch (complete)
+* 1 hour: add a sklabelnode for each circle
+* 1 hour: make the label for each circle be an integer value
+* 1 hour: make labelnode for each circle follow circle as it is dragged
 
 
 * day 3 - add a third element, and implement the logic of different elemental interactions
