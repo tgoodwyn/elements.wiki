@@ -105,7 +105,9 @@ greenValue += 1
 
 * day 3 - 
  * 2 hours: make the sklabel node follow its parent circle around the screen
- * 4 hours: tighten code for elemental interactions - do not repeat yourself!
+ * 2 hours: implement physics contact into elemental combinations
+-- have a contact event registered
+-- as a result of this event: some animation happens, circle being dragged returns to its original position, values are changedyhhjnjuhyy
 * 2 hours: set randomly generated initial values for each element
 
 * day 4 - 
