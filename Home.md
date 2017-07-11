@@ -88,8 +88,8 @@ by end of week - have built version 1
 * 1 hour: implement touches moved: objectGrabbed.position moves with touch (complete)
 * 1 hour: add a sklabelnode for each circle (complete)
 * 1 hour: make the label for each circle be an integer value (complete)
-* 1 hour: make labelnode for each circle follow circle as it is dragged
-* 2 hours: make labels change based on certain interactions
+* 1 hour: make labelnode alternate to a readable color when circle is being dragged (complete)
+* 2 hours: make labels change based on certain interactions (complete)
 if objectGrabbed.name = "greenCircle"
 if objectGrabbed.position = redCenter
 redValue += 1
@@ -99,13 +99,14 @@ if objectGrabbed.position = blackCenter
 greenValue -= 1
 if objectGrabbed.position = blueCenter
 greenValue += 1
-* 2 hours - answer question: what is contact mechanic?
+* 2 hours - answer question: what is contact mechanic (complete, for now)
 
 
 
-* day 3 - add a third element, and implement the logic of different elemental interactions
- * 4 hours: make the sklabel node follow its parent circle around the screen
- * 4 hours: code the addition changes when supporting elements interact
+* day 3 - 
+ * 2 hours: make the sklabel node follow its parent circle around the screen
+ * 4 hours: tighten code for elemental interactions - do not repeat yourself!
+* 2 hours: set randomly generated initial values for each element
 
 * day 4 - 
  * 4 hours: code the subtraction changes for when damaging elements interact
