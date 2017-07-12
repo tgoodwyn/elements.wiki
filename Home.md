@@ -107,11 +107,18 @@ greenValue += 1
 * AM: 
 -- add contact between ball and goal
 -- make goal remain stationary
- * 2 hours: make the sklabel node follow its parent circle around the screen
- * 2 hours: implement physics contact into elemental combinations
+ * 2 hours: implement physics contact into elemental combinations (complete)
 -- have a contact event registered
--- as a result of this event: some animation happens, circle being dragged returns to its original position, values are changedyhhjnjuhyy
-* 2 hours: set randomly generated initial values for each element
+-- as a result of this event: some animation happens, circle being dragged returns to its original position, values are changed
+* 2 hours: set randomly generated initial values for each element (complete)
+* 1 hour: add a reset button (complete)
+
+PM: 
+2 hours: challenge elements
+-- add timer
+-- add "gameComplete" mode
+-- have "gameComplete" mode display "timeTaken" and reset button
+
 
 * day 4 - 
  * 4 hours: code the subtraction changes for when damaging elements interact
