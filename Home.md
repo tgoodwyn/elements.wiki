@@ -104,6 +104,9 @@ greenValue += 1
 
 
 * day 3 - 
+* AM: 
+-- add contact between ball and goal
+-- make goal remain stationary
  * 2 hours: make the sklabel node follow its parent circle around the screen
  * 2 hours: implement physics contact into elemental combinations
 -- have a contact event registered
